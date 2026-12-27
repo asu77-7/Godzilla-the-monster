@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-atomic-blue: #00C8FF;
+  --color-volcanic-red: #E32F20;
+  --color-molten-orange: #FF8E2C;
+  --color-success: #2EE59D;
+
+  --color-dark-primary: #99DEFF;
+  --color-dark-on-primary: #003546;
+  --color-dark-primary-container: #00C8FF;
+  --color-dark-on-primary-container: #005068;
+  --color-dark-secondary: #FFB4A8;
+  --color-dark-on-secondary: #690000;
+  --color-dark-secondary-container: #B30000;
+  --color-dark-on-secondary-container: #FFBEB3;
+  --color-dark-tertiary: #FFCAA7;
+  --color-dark-on-tertiary: #4F2500;
+  --color-dark-tertiary-container: #FFA45F;
+  --color-dark-on-tertiary-container: #753900;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+
+  --color-dark-background: #101319;
+  --color-dark-on-background: #E1E2EB;
+  --color-dark-surface: #101319;
+  --color-dark-surface-dim: #101319;
+  --color-dark-surface-bright: #363940;
+  --color-dark-surface-container-lowest: #0B0E14;
+  --color-dark-surface-container-low: #191C22;
+  --color-dark-surface-container: #1D2026;
+  --color-dark-surface-container-high: #272A30;
+  --color-dark-surface-container-highest: #32353B;
+  --color-dark-on-surface: #E1E2EB;
+  --color-dark-surface-variant: #3C484F;
+  --color-dark-on-surface-variant: #BCC8D0;
+  --color-dark-outline: #86939A;
+  --color-dark-outline-variant: #3C484F;
+
+  --font-display: "Exo 2", sans-serif;
+  --font-headline: "Exo 2", sans-serif;
+  --font-title: "Commissioner", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+  --font-label: "Commissioner", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #0B0E14;
+    color: #E1E2EB;
+    font-family: "Commissioner", sans-serif;
+  }
+
+  button,
+  a {
+    outline-color: #00C8FF;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #00C8FF;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes atomicPulse {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes beamFlash {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.atomic-aura {
+  animation: atomicPulse 3.6s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.animate-beam-flash {
+  animation: beamFlash 0.14s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atomic-aura,
+  .animate-float-slow,
+  .animate-beam-flash {
+    animation: none !important;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0E14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3C484F;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00C8FF;
+}

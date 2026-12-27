@@ -1,0 +1,6 @@
+{
+  "name": "Godzilla: Rise of the Titans",
+  "description": "An action kaiju combat game featuring Tokyo Bay battles, titan collection, upgrades, missions, and achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

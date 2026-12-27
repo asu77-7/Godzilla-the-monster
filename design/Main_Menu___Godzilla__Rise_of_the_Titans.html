@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main Menu — Godzilla: Rise of the Titans</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81b143e705393447===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'atomic-blue': '#00C8FF',
+        'volcanic-red': '#E32F20',
+        'molten-orange': '#FF8E2C',
+        'success': '#2EE59D',
+        'light-primary': '#006684',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00C8FF',
+        'light-on-primary-container': '#005068',
+        'light-secondary': '#BA0904',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DF2D1E',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#944A00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFA45F',
+        'light-on-tertiary-container': '#753900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#191C22',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D8DAE2',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FC',
+        'light-surface-container': '#ECEDF6',
+        'light-surface-container-high': '#E6E8F0',
+        'light-surface-container-highest': '#E1E2EB',
+        'light-on-surface': '#191C22',
+        'light-surface-variant': '#D8E4EC',
+        'light-on-surface-variant': '#3C484F',
+        'light-outline': '#6C7980',
+        'light-outline-variant': '#BCC8D0',
+        'dark-primary': '#99DEFF',
+        'dark-on-primary': '#003546',
+        'dark-primary-container': '#00C8FF',
+        'dark-on-primary-container': '#005068',
+        'dark-secondary': '#FFB4A8',
+        'dark-on-secondary': '#690000',
+        'dark-secondary-container': '#B30000',
+        'dark-on-secondary-container': '#FFBEB3',
+        'dark-tertiary': '#FFCAA7',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#FFA45F',
+        'dark-on-tertiary-container': '#753900',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101319',
+        'dark-on-background': '#E1E2EB',
+        'dark-surface': '#101319',
+        'dark-surface-dim': '#101319',
+        'dark-surface-bright': '#363940',
+        'dark-surface-container-lowest': '#0B0E14',
+        'dark-surface-container-low': '#191C22',
+        'dark-surface-container': '#1D2026',
+        'dark-surface-container-high': '#272A30',
+        'dark-surface-container-highest': '#32353B',
+        'dark-on-surface': '#E1E2EB',
+        'dark-surface-variant': '#3C484F',
+        'dark-on-surface-variant': '#BCC8D0',
+        'dark-outline': '#86939A',
+        'dark-outline-variant': '#3C484F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Exo 2"', 'sans-serif'],
+        'headline': ['"Exo 2"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes atomicPulse {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.06); }
+    }
+    .atomic-aura {
+      animation: atomicPulse 3.6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface antialiased">
+  <div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between bg-dark-surface-container-lowest">
+    <!-- Full-bleed 3D Godzilla behind destroyed city -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFQfX2dNBoAGVGE8W9DnQJ5C5FGbklTRLH8iecRuIn5MUksLmVploDRb6SewnQpxebiF-8LfHScy7WE60J76x-R3EktNCfBDcr2ntalKy914zbB1gFxz61Lw_Mtq29CzdL9PsV4qgXEMLyUhFIm0qPDImtOAXq0IVn2sviPzoSP0ZF8SCMcb27_G4-NBauo5Af757XoSF2PTFTysxPgEPAREZa5azy7_DZQkebVLofQwcsBRGcNzLq-884Gg" alt="Colossal Godzilla standing behind a burning destroyed city at night with glowing atomic blue dorsal spines" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="dd0d84e04c28343a===../../images/hero_godzilla_city.jpg">
+
+    <!-- Animated-style Atomic Energy Aura behind Godzilla -->
+    <div aria-hidden="true" class="atomic-aura pointer-events-none absolute right-1/4 top-1/4 w-96 h-96 rounded-full bg-atomic-blue/20 blur-3xl"></div>
+
+    <!-- Directional Dark Scrims for AAA readability -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-r from-dark-surface-container-lowest/95 via-dark-surface-container-lowest/75 to-dark-surface-container-lowest/25"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest/90 via-transparent to-dark-surface-container-lowest/70"></div>
+
+    <!-- Top Header Bar: Player Profile & Currencies -->
+    <header class="relative z-10 flex flex-wrap items-center justify-between gap-gutter-md px-page-margin py-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container-highest/90 text-dark-primary border border-dark-outline-variant uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-atomic-blue"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Build 3.4 • Online</span>
+        </span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface-variant hidden sm:inline">MONARCH TACTICAL NET</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <!-- Currencies -->
+        <div class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-dark-surface-container/90 border border-dark-outline-variant">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-molten-orange text-title-md" aria-hidden="true">monetization_on</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">48,250</span>
+          </div>
+          <span class="w-px h-4 bg-dark-outline-variant" aria-hidden="true"></span>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-atomic-blue text-title-md" aria-hidden="true">diamond</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">1,420</span>
+          </div>
+        </div>
+
+        <!-- Player Identity Pill -->
+        <button type="button" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high/90 border border-dark-outline-variant hover:border-atomic-blue transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-atomic-blue" aria-hidden="true">shield_person</span>
+          <div class="text-left">
+            <div data-design-text-token="label-lg" class="font-headline text-label-lg text-dark-on-surface">KAIJU_PRIME</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary tabular-nums">LVL 42 • APEX</div>
+          </div>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content Grid: Left Menu Stack + Right Cinematic Focus -->
+    <main class="relative z-10 flex-1 grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl px-page-margin py-gutter-md">
+      <!-- Left Column: Game Title & 10 Main Menu Items -->
+      <section class="lg:col-span-5 flex flex-col gap-gutter-lg max-w-md">
+        <!-- Title Lockup -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-dark-secondary uppercase tracking-widest">
+            AAA Titan Action
+          </span>
+          <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-dark-on-surface uppercase tracking-tight text-balance">
+            <span data-design-text-token="display-lg">GODZILLA</span>
+          </h1>
+          <p class="font-headline text-headline-md text-atomic-blue uppercase tracking-wider">
+            <span data-design-text-token="headline-md">Rise of the Titans</span>
+          </p>
+        </div>
+
+        <!-- Primary Action Pair -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-primary-container text-dark-on-primary-container uppercase tracking-wider transition-transform duration-state-change ease-state-change hover:brightness-110 active:scale-95">
+            <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg">Start Game</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:border-atomic-blue hover:text-dark-primary active:scale-95">
+            <span class="material-symbols-outlined" aria-hidden="true">resume</span>
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg">Continue Game</span>
+          </button>
+        </div>
+
+        <!-- Navigation Menu List (All Remaining 8 Required Items) -->
+        <nav aria-label="Main game menu" class="flex flex-col gap-gutter-xs bg-dark-surface-container-low/85 border border-dark-outline-variant rounded-md p-gutter-sm">
+          <a href="#game-modes" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm hover:bg-dark-surface-container-high transition-colors duration-state-change group">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">sports_esports</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface group-hover:text-dark-primary">Game Modes</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">6 Modes</span>
+          </a>
+
+          <a href="../monster-collection/MonsterCollection.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm hover:bg-dark-surface-container-high transition-colors duration-state-change group">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">pets</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface group-hover:text-dark-primary">Monster Collection</span>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-atomic-blue tabular-nums">6 / 8</span>
+          </a>
+
+          <a href="#upgrade-monsters" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm hover:bg-dark-surface-container-high transition-colors duration-state-change group">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-molten-orange" aria-hidden="true">upgrade</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface group-hover:text-dark-primary">Upgrade Monsters</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-molten-orange">Ready</span>
+          </a>
+
+          <a href="#missions" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm hover:bg-dark-surface-container-high transition-colors duration-state-change group">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">assignment</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface group-hover:text-dark-primary">Missions</span>
+            </div>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">3</span>
+            </span>
+          </a>
+
+          <a href="#achievements" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm hover:bg-dark-surface-container-high transition-colors duration-state-change group">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-dark-on-surface-variant" aria-hidden="true">emoji_events</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface group-hover:text-dark-primary">Achievements</span>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface-variant tabular-nums">34 / 50</span>
+          </a>
+
+          <a href="#settings" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm hover:bg-dark-surface-container-high transition-colors duration-state-change group">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-dark-on-surface-variant" aria-hidden="true">settings</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface group-hover:text-dark-primary">Settings</span>
+            </div>
+            <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <a href="#player-profile" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm hover:bg-dark-surface-container-high transition-colors duration-state-change group">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-dark-on-surface-variant" aria-hidden="true">person</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface group-hover:text-dark-primary">Player Profile</span>
+            </div>
+            <span class="material-symbols-outlined text-dark-on-surface-variant text-title-md" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <button type="button" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm hover:bg-dark-secondary-container/30 transition-colors duration-state-change group text-left">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-volcanic-red" aria-hidden="true">power_settings_new</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-secondary group-hover:text-dark-on-secondary-container">Exit Game</span>
+            </div>
+          </button>
+        </nav>
+      </section>
+
+      <!-- Right Column: Active Campaign / Titan Event Card -->
+      <aside class="lg:col-span-7 flex flex-col items-end justify-end self-end">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full max-w-sm rounded-md bg-dark-surface-container/90 border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-molten-orange uppercase tracking-wider">Active Campaign</span>
+            <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-secondary-container text-dark-on-secondary-container uppercase">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Boss Alert</span>
+            </span>
+          </header>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">Chapter 04: Tokyo Bay</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            King Ghidorah has breached the Pacific defense grid. Deploy Godzilla to intercept before landfall.
+          </p>
+        </article>
+      </aside>
+    </main>
+
+    <!-- Bottom Footer Strip -->
+    <footer class="relative z-10 flex flex-wrap items-center justify-between gap-gutter-md px-page-margin py-gutter-md border-t border-dark-outline-variant/50 bg-dark-surface-container-lowest/80">
+      <div class="flex items-center gap-gutter-lg">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">ACTIVE TITAN: <strong class="text-dark-on-surface">GODZILLA (LVL 18)</strong></span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant hidden sm:inline">DAILY REWARD: <strong class="text-molten-orange">DAY 5 READY</strong></span>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface-variant">PRESS ENTER TO DEPLOY</span>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>
